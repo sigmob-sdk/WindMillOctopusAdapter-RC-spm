@@ -1,0 +1,20 @@
+{
+  "package": {
+    "arm64_simulator": true,
+    "cdn_url": "https://sdkres.sigmob.cn/ToBid/ios/spm/rc/sha256/76a3e4a3043083c1c5d412b4bd6f68186c3bdfc07289d6c6c8add25c6a0fd5aa/WindMillOctopusAdapter.xcframework.zip",
+    "filename": "WindMillOctopusAdapter.xcframework.zip",
+    "files": {
+      "Package.swift": "d380ad53c0e6f73627e4ee9ab214a97eed067961ae7380fecbb21c42e69ca29f",
+      "Sources/OctopusAdapterSupport/Support.swift": "78bfea5110a89b70d8fa1eaca3073517c554ef6c7961653e3768fb103354e0a4"
+    },
+    "product": "OctopusAdapter",
+    "repo": "WindMillOctopusAdapter-RC-spm",
+    "sha256": "76a3e4a3043083c1c5d412b4bd6f68186c3bdfc07289d6c6c8add25c6a0fd5aa",
+    "tag": "5.12.0",
+    "url": "https://github.com/sigmob-sdk/WindMillOctopusAdapter-RC-spm.git"
+  },
+  "plan_sha256": "f9b86984b5603733f2f9d9ba3815b0ee849052b77a09426cf009f31922c9efa9",
+  "sdk_version": "5.12.0",
+  "source_commit": "c9cf84f83fbb39477ec8fb89d9d820c4b5ab69b6",
+  "status": "rc"
+}
